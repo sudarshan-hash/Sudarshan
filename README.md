@@ -1,66 +1,65 @@
 <h1 align="center">Hi 👋, I'm Sudarshan Tambe</h1>
-<h3 align="center">Java Script Developer | React Developer | Frontend Developer </h3>
+<h3 align="center">Frontend Developer · React · TypeScript</h3>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250" alt="coder-gif">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250" alt="Animation of a developer coding">
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sudarshan-hash&label=Profile%20views&color=0e75b6&style=flat" alt="sudarshan-hash" />
-  <img src="https://img.shields.io/github/followers/sudarshan-hash?label=Followers&style=social" alt="followers" />
-  <img src="https://img.shields.io/github/stars/sudarshan-hash?style=social" alt="stars" />
+  <a href="https://www.linkedin.com/in/sudarshan-tambe"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://x.com/SudarshanT1164"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
 </p>
 
----
+## 🧑‍💻 About me
 
-## 🧑‍💻 About Me
+- 💻 I build web apps with **React** and **TypeScript**, and the APIs behind them with **FastAPI** and **Spring Boot**
+- 🎓 B.E. in Information Technology
+- 🌱 Currently learning **system design**, **Linux** and **DevOps**
+- 🤝 Open to opportunities, collaborations and tech discussions
 
-- 🎓 Final-year B.E. (Information Technology) student  
-- 🚀 Passionate about web development,  backend, Linux, and DevOps  
-- 🌱 Currently exploring **React**, **Redux**, and **system design**
-- 📚 Learning one step at a time with a build-first mindset
+## 🚀 Projects
 
----
+### [QuizMind](https://quizmindai.netlify.app/)
 
-## ⚒️ Tech Stack
+Pick a subject, get a fresh set of AI-generated multiple-choice questions, and see your score with a right/wrong breakdown.
 
-### 🚀 Backend
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+**Built with:** React 19, TypeScript, TanStack Query and Router, Tailwind CSS, FastAPI, Groq
 
-### 💻 Frontend
+[Live demo](https://quizmindai.netlify.app/) · [Frontend code](https://github.com/sudarshan-hash/quizmind-ai) · [Backend code](https://github.com/sudarshan-hash/quizmind-ai-backend)
+
+### [Book Inventory](https://github.com/sudarshan-hash/BookInventoryManagementFrontend)
+
+Browse a book collection, search by title or author, and open a details page for each book.
+
+**Built with:** React 19, TanStack Query, Tailwind CSS, Java 17, Spring Boot, PostgreSQL, Docker
+
+[Frontend code](https://github.com/sudarshan-hash/BookInventoryManagementFrontend) · [Backend code](https://github.com/sudarshan-hash/BookInventoryManagementBackend)
+
+## ⚒️ Tech stack
+
+**Frontend**
+
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-### 🛢️ Database
+**Backend**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-### 🐳 DevOps & Tools
+**DevOps & tools**
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sudarshan-hash&show_icons=true&theme=tokyonight" width="45%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sudarshan-hash&theme=tokyonight" width="45%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudarshan-hash&layout=compact&theme=tokyonight" width="50%" />
-</p>
-
----
-
-## 🤝 Let’s Connect
-
-I'm open to:
-- 🔍 Internship opportunities  
-- 🤝 Collaborations on beginner-friendly projects  
-- 💬 Tech discussions and peer learning
-
