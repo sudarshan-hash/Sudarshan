@@ -1,27 +1,36 @@
-<img src="assets/banner.svg" width="100%" alt="Sudarshan Tambe, frontend developer">
-
-I build web apps with **React** and **TypeScript**, and the APIs behind them with **FastAPI** and **Spring Boot**. My background is in Information Technology (B.E.), and I'm learning system design, Linux and DevOps.
-
-Open to opportunities, collaborations and tech discussions.
-
-<a href="https://www.linkedin.com/in/sudarshan-tambe"><img src="assets/linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;<a href="https://x.com/SudarshanT1164"><img src="assets/x.svg" height="40" alt="X (Twitter)"></a>
+<picture>
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/terminal-dark-phone.svg">
+  <source media="(max-width: 767px)" srcset="assets/terminal-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <img src="assets/terminal-light.svg" width="100%" alt="Sudarshan Tambe, Frontend Developer. B.E. Information Technology, graduated, open to opportunities. Frontend: React, TypeScript, JavaScript, Tailwind. Backend: FastAPI, Spring Boot, Python, Java. Database: PostgreSQL, MySQL, MongoDB, Redis. Tools: Docker, Git, Linux. Learning: system design, DevOps.">
+</picture>
 
 ## Projects
 
-<a href="https://quizmindai.netlify.app/"><img src="assets/quizmind.svg" width="100%" alt="QuizMind: pick a subject, get a fresh AI quiz"></a>
+### [quizmind-ai](https://github.com/sudarshan-hash/quizmind-ai)
 
-**QuizMind** writes a new set of multiple-choice questions for the subject you pick, then shows your score and what you got right and wrong. React 19, TypeScript, TanStack Query and Router, FastAPI, Groq.
+AI quiz generator. Pick a subject, answer 10 fresh multiple-choice questions, and see your score with a right/wrong breakdown.
 
-[Try it live](https://quizmindai.netlify.app/) · [Frontend code](https://github.com/sudarshan-hash/quizmind-ai) · [Backend code](https://github.com/sudarshan-hash/quizmind-ai-backend)
+```text
+React -> FastAPI -> Groq
+```
 
-<br>
+`React 19` `TypeScript` `TanStack Query` `TanStack Router` `Tailwind CSS` `FastAPI`
 
-<a href="https://github.com/sudarshan-hash/BookInventoryManagementFrontend"><img src="assets/book-inventory.svg" width="100%" alt="Book Inventory: browse, search, read more"></a>
+[Live demo](https://quizmindai.netlify.app/) · [Frontend](https://github.com/sudarshan-hash/quizmind-ai) · [Backend](https://github.com/sudarshan-hash/quizmind-ai-backend)
 
-**Book Inventory** lets you browse a book collection, search by title or author, and open a details page for each book. React 19, Tailwind CSS, Java 17, Spring Boot, PostgreSQL, Docker.
+### [book-inventory](https://github.com/sudarshan-hash/BookInventoryManagementFrontend)
 
-[Frontend code](https://github.com/sudarshan-hash/BookInventoryManagementFrontend) · [Backend code](https://github.com/sudarshan-hash/BookInventoryManagementBackend)
+Book catalogue with search by title or author and a details page for each book, on top of a REST API.
 
-## What I work with
+```text
+React -> Spring Boot -> PostgreSQL
+```
 
-<img src="assets/stack.svg" width="100%" alt="Frontend: React, TypeScript, JavaScript, Tailwind. Backend: FastAPI, Spring Boot, Python, Java. Data: PostgreSQL, MySQL, MongoDB, Redis. Tools: Docker, Git, Linux.">
+`React 19` `TanStack Query` `Tailwind CSS` `Java 17` `Spring Boot` `Spring Data JPA` `PostgreSQL` `Docker`
+
+[Frontend](https://github.com/sudarshan-hash/BookInventoryManagementFrontend) · [Backend](https://github.com/sudarshan-hash/BookInventoryManagementBackend)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/sudarshan-tambe) · [X](https://x.com/SudarshanT1164)
